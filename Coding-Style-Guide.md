@@ -61,8 +61,19 @@ When using code from elsewhere, always make sure to cite sources **with a link.*
 ## Example Snippet
 
 ```
-class Foo : public MonoBehaviour
+/*
+    This is an example of a Unity class script
+    No Bob's were harmed in the making of this psuedocode
+*/
+class BobFoo : public MonoBehaviour
 {
-    //wip
+    const int BOB_IS_TWO = 2
+    int bob = 1; //This is Bob
+
+    //Please clap
+    void BobsBirthday()
+    {
+        bob = BOB_IS_TWO;
+    }
 }
 ```
