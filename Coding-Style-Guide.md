@@ -19,7 +19,7 @@ Constant variable names should be written in SNAKE_CASE.
 Function names should be UpperCamelCase.
 
 ```
-int Bar()
+int BeyondAllReason()
 {
     return 0;
 }
