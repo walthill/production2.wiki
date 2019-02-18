@@ -1,4 +1,4 @@
-Your one stop shop for coding resources. Find help, get familiar with a new aspect of Unity, and more!
+Your one stop shop for coding resources. Find help, learn a new aspect of Unity, and more!
 
 [Unity API Documentation](https://docs.unity3d.com/ScriptReference/)
  
