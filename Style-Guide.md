@@ -1,4 +1,4 @@
-The one about coding well and looking good doing it. 
+Coding well and looking good doing it. 
 
 ## Naming Conventions
 ### Script Names
