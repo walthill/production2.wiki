@@ -54,7 +54,9 @@ Multi line comments should use `/**/`
 ```
 
 # Attribution
-When using code from elsewhere, always make sure to cite sources **with a link**
+When using code from elsewhere, always make sure to cite sources **with a link.** Here's an example from the repo.
+
+` //some help w/ slopes https://www.reddit.com/r/Unity3D/comments/2b696a/rotate_player_to_angle_of_slope/`
 
 ## Example Snippet
 
