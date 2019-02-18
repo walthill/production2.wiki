@@ -1,4 +1,4 @@
-Welcome to the Reboot coding wiki!
+Welcome to the Reboot coding wiki! Take a look around. 
 
 [Code Review](https://github.com/walthill/production2/wiki/Code-Review)
 
