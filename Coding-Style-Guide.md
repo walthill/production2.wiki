@@ -1,4 +1,4 @@
-Coding well and looking good doing it. 
+The goal of this page is to help create a cohesive coding standard for the team in order to make it easier to move between code written by other team members. Let me know if this style guide is missing something or could use some changes.  
 
 # Naming Conventions
 ### Script Names
