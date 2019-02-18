@@ -20,7 +20,7 @@ Non-Unity function comments should be written above the function declaration and
 //This is a function comment
 void Awake()
 {
-    //do stuff here
+    //Do stuff here
 }
 ```
 
