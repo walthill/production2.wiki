@@ -6,7 +6,7 @@ Script names should be written in UpperCamelCase and should match the class name
 
 **ex:** NewClassObject.cs
 
-### Managers
+### Manager Classes
 All manager scripts _**need**_
  to end in "Boi"
 
