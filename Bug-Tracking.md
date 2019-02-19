@@ -2,6 +2,8 @@ Bug tracking will be done through Github's issues section. Below is a walk throu
 
 _Be sure to label the issue as a bug._
 
+### Template
+
 **Summary**: A quick snippet about the bug
 
 **Expected Behavior**: What the functionality should be
