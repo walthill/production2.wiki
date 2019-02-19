@@ -12,4 +12,4 @@ _Be sure to label the issue as a bug._
 
 **Reporduction Steps**: Steps to recreate the bug
 
-**Severity**: should be included in title of the bug report on a scale from LOW to HIGH
+**Severity**: Should be included in title of the bug report on a scale from LOW to HIGH
