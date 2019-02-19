@@ -6,6 +6,11 @@ Script names should be written in UpperCamelCase and should match the class name
 
 **ex:** NewClassObject.cs
 
+### Managers
+All manager scripts need to end in "Boi"
+
+**ex:** GameBoi.cs
+
 ### Variables
 Non-constant variable names should be written in lowerCamelCase. Parameters as well.
 
