@@ -10,7 +10,7 @@ Pull requests to `develop` must be approved by one team member.
 Pull requests to 'master' must be approved by three team members.
 
 
-# In Person Code Review
+# In Person
 Bring your code your code to meetings for face to face feedback.
 
 Code reviews on request. 
