@@ -9,7 +9,7 @@ All development branches should be merged into `develop`. A **pull request** is 
 
 Pull requests to `develop` must be approved by one team member.
 
-Pull requests to 'master' must be approved by three team members.
+Pull requests to `master` must be approved by three team members.
 
 
 # In Person
