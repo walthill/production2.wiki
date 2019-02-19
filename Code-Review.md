@@ -1,3 +1,5 @@
+_Code reviews on request._
+
 # Merging Branches
 
 All development branches should be merged into `develop`. A **pull request** is required
@@ -12,5 +14,3 @@ Pull requests to 'master' must be approved by three team members.
 
 # In Person
 Bring your code your code to meetings for face to face feedback.
-
-Code reviews on request. 
