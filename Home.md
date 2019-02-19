@@ -6,4 +6,4 @@ Code Review
 
 [Style Guide](https://github.com/walthill/production2/wiki/Coding-Style-Guide)
 
-[Resources](https://github.com/walthill/production2/wiki/Resources)
+[Additional Resources](https://github.com/walthill/production2/wiki/Resources)
