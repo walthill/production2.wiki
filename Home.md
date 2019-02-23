@@ -4,7 +4,7 @@ Welcome to the Reboot coding wiki! Take a look around.
 
 [Additional Resources](https://github.com/walthill/production2/wiki/Additional-Resources)
 
-[Tech Art](https://github.com/walthill/production2/blob/feature/art/prototype3/Reboot/scripts/info.txt)
+[Tech Art](https://github.com/walthill/production2/blob/feature/art/prototype3/Reboot/scripts/How%20To.txt)
 
 [Bug Tracking](https://github.com/walthill/production2/wiki/Bug-Tracking)
 
