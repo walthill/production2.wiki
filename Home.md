@@ -1,4 +1,4 @@
-Welcome to the Reboot coding wiki! Take a look around. 
+Welcome to the <strong>Reboot Technical Wiki</strong>! Take a look around. 
 
 **NOTE**: All development should be branched from `develop`
 
