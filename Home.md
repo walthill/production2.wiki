@@ -1,11 +1,9 @@
-## Welcome to the Reboot Technical Wiki! 
+# Welcome to the Reboot Technical Wiki! 
 Take a look around.
 
-**NOTE**: All development should be branched from `develop`
+_NOTE_: All development should be branched from `develop`
 
-***
-
-### Table of Contents
+## Table of Contents
 
 **Getting Started**
 
