@@ -1,4 +1,4 @@
-The central page for technical breakdowns of the game's systems and mechanics
+This is the central page for technical breakdowns of the game's systems and mechanics
 
 **Gameplay**
 
