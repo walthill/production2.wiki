@@ -12,4 +12,6 @@ Player movement in _Reboot_ is physics based, making use of Unity's [Rigidbody](
 
 ## Turning
 
-Turning the player is achieved by...
+Turning the player, when not drifting is achieved by calling `Transform.Rotate()`. A Vector3 is passed in with a y value containing player input multiplied by a rotation speed factor.
+
+When drifting, the Vector3 passed into `Transform.Rotate()` is given a y value containing player input and a scaling rotation factor in order to allow for quicker turning when drifting.
