@@ -3,6 +3,8 @@ Take a look around.
 
 _NOTE_: All development should be branched from `develop`
 
+![Poster](https://github.com/walthill/production2/blob/master/prototype3/screens/poster.png)
+
 ## Table of Contents
 
 **Getting Started**
