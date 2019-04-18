@@ -1,1 +1,0 @@
-![](https://github.com/walthill/production2/blob/master/prototype3/screens/gamesfest.jpg)
