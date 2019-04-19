@@ -13,7 +13,7 @@ _NOTE_: All development should be branched from [`develop`](https://github.com/w
 
 ### [Code Review](https://github.com/walthill/production2/wiki/Code-Review)
 
-### [Style Guide](https://github.com/walthill/production2/wiki/Coding-Style-Guide)
+### [Style Guide](https://github.com/walthill/production2/wiki/Style-Guide-Home)
 
 ## **Technical Breakdown**
 
