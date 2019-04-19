@@ -14,9 +14,9 @@ This is the central page for technical breakdowns of the game's systems and mech
 
 **Utility**
 
-[Multi-Scene Loading](https://github.com/walthill/production2/wiki/Multi-Scene-Loading)
+[Multi-Scene Editing](https://github.com/walthill/production2/wiki/Multi-Scene-Editing)
 
-[Loading Level Scenes]()
+[Loading Level Scenes](https://github.com/walthill/production2/wiki/Loading-Level-Scenes) (For Builds)
 
 [Scene Relays]()
 
