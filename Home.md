@@ -1,5 +1,5 @@
 # Welcome to the Reboot Technical Wiki! 
-Take a look around.
+This wiki is meant to keep team members up to speed with the current state of the technical aspects of the game's mechanics and systems.
 
 _NOTE_: All development should be branched from [`develop`](https://github.com/walthill/production2/tree/develop)
 
