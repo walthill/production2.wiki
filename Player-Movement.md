@@ -19,7 +19,19 @@ In cases where the player is decelerating, the target velocity is set to the min
 
 ## Alignment
 
+_Functions:_ `AlignPlayerWithGround`, `JumpAlignRaycast`
 
+Player alignment refers to the movement code that keeps our player rotated parallel to the bowl play space. Player alignment is utilized every physics step for standard, grounded alignment and alignment on descent from a jump. 
+
+When either raycast hits successfully, the player transform is rotated from its current rotation to the rotation of the raycast hit's normal with a [spherical lerp](https://docs.unity3d.com/ScriptReference/Quaternion.Slerp.html). 
+
+```
+//Capture a rotation that makes player move in parallel with ground surface, lerp to that rotation
+Quaternion targetRotation = Quaternion.FromToRotation(transform.up, hit.normal) * transform.rotation;
+
+//Apply new rotation
+transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, Time.deltaTime * 12.0f);
+```
 
 ## Crouching
 
@@ -29,13 +41,13 @@ Crouching is a movement mechanic that is currently handled outside of the player
 
 ## Jumping
 
-_Functions_: `Jump`
+_Functions_: `Jump`, `JumpLandRaycast`
 
 Player input for jump is currently mapped to the A button. This input is stored in a boolean to determine if the jump code should run. 
 
-If the player hits the A button while on the ground, `AddForceAtPosition()` is called on the player object's rigidbody. The force value is given by the variable `arcadeData.jumpForce` which can be altered from the Unity editor. Below is an snippet of the jump code found in `Jump()`.
+If the player hits the A button while on the ground, `AddForceAtPosition()` is called on the player object's rigidbody. The force value is given by the variable `arcadeData.jumpForce` which can be altered from the Unity editor. Below is an snippet of the jump code found in `Jump()`. The jump sound _(link to sound wiki coming soon)_ is called from the same function.
 
-The jump sound _(link to sound wiki coming soon)_ is called from the same function.
+The jump mechanic also makes use of a dedicated raycast to determine when the player has returned to the ground. When the raycast hits successfully, a landing sound is played. 
 
 `rb.AddForceAtPosition(jumpVec, objTransform.position, ForceMode.Impulse);`
 
