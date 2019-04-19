@@ -10,11 +10,11 @@ This is the central page for technical breakdowns of the game's systems and mech
 
 [Collectibles]()
 
-[Scoring]()
+[Scoring](https://github.com/walthill/production2/wiki/Scoring)
 
 **Utility**
 
-[Multi-Scene Loading]()
+[Multi-Scene Loading](https://github.com/walthill/production2/wiki/Multi-Scene-Loading)
 
 [Loading Level Scenes]()
 
