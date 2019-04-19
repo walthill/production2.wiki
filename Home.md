@@ -1,7 +1,7 @@
 # Welcome to the Reboot Technical Wiki! 
 Take a look around.
 
-_NOTE_: All development should be branched from `develop`
+_NOTE_: All development should be branched from [`develop`](https://github.com/walthill/production2/tree/develop)
 
 ![Poster](https://github.com/walthill/production2/blob/master/prototype3/screens/poster.png)
 
