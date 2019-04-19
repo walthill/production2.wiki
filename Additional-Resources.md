@@ -12,6 +12,8 @@ Your one stop shop for coding resources. Find help, learn a new aspect of Unity,
 
 [Github Help](https://help.github.com/)
 
+[Markdown Help](https://daringfireball.net/projects/markdown/basics)
+
 [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
 
 ## For Fun
