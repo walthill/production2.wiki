@@ -1,4 +1,4 @@
-**Script(s) Referenced:** [`PlayerSkateMovement.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/PlayerSkateMovement.cs)
+**Script(s) Referenced:** [`GravityScaleScr.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/GravityScaleScr.cs)
 
 ## Crouching
 
