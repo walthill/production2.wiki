@@ -10,4 +10,6 @@ If the player hits the A button while on the ground, `AddForceAtPosition()` is c
 
 The jump mechanic also makes use of a dedicated raycast to determine when the player has returned to the ground. When the raycast hits successfully, a landing sound is played. 
 
-`rb.AddForceAtPosition(jumpVec, objTransform.position, ForceMode.Impulse);`
+```C#
+rb.AddForceAtPosition(jumpVec, objTransform.position, ForceMode.Impulse);
+```
