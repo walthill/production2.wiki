@@ -5,24 +5,24 @@ _NOTE_: All development should be branched from [`develop`](https://github.com/w
 
 ![Poster](https://github.com/walthill/production2/blob/master/prototype3/screens/poster.png)
 
-## Table of Contents
+# Table of Contents
 
-**Getting Started**
+## **Getting Started**
 
-[Bug Tracking](https://github.com/walthill/production2/wiki/Bug-Tracking)
+### [Bug Tracking](https://github.com/walthill/production2/wiki/Bug-Tracking)
 
-[Code Review](https://github.com/walthill/production2/wiki/Code-Review)
+### [Code Review](https://github.com/walthill/production2/wiki/Code-Review)
 
-[Style Guide](https://github.com/walthill/production2/wiki/Coding-Style-Guide)
+### [Style Guide](https://github.com/walthill/production2/wiki/Coding-Style-Guide)
 
-**Technical Breakdown**
+## **Technical Breakdown**
 
-[Technical Design](https://github.com/walthill/production2/wiki/Technical-Design)
+### [Technical Design](https://github.com/walthill/production2/wiki/Technical-Design)
 
-(wip) [Tech Art]()
+### (wip) [Tech Art]()
 
 ***
 
-[Pineapple Wiki](https://pineapple.champlain.edu/projects/sp19-team-13-wiley/wiki/Wiki)
+### [Pineapple Wiki](https://pineapple.champlain.edu/projects/sp19-team-13-wiley/wiki/Wiki)
 
-[Additional Resources](https://github.com/walthill/production2/wiki/Additional-Resources)
+### [Additional Resources](https://github.com/walthill/production2/wiki/Additional-Resources)
