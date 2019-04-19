@@ -8,7 +8,7 @@ Player alignment refers to the movement code that keeps our player rotated paral
 
 When either raycast hits successfully, the player transform is rotated from its current rotation to the rotation of the raycast hit's normal with a [spherical lerp](https://docs.unity3d.com/ScriptReference/Quaternion.Slerp.html). 
 
-```
+```C#
 //Capture a rotation that makes player move in parallel with ground surface, lerp to that rotation
 Quaternion targetRotation = Quaternion.FromToRotation(transform.up, hit.normal) * transform.rotation;
 
