@@ -2,7 +2,7 @@
 
 The scoring system in _Reboot_ is calculated through a combination of time spent in the max speed channel, collectibles found, and a multiplier based on the player's highest speed channel reached. 
 
-```
+```C#
         //Speed Multiplier
         if (ch == SpeedChannel.SPEEDY)
             speedMultiplier = 1;
