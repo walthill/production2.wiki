@@ -19,7 +19,7 @@ _NOTE_: All development should be branched from [`develop`](https://github.com/w
 
 ### [Technical Design](https://github.com/walthill/production2/wiki/Technical-Design)
 
-### [Tech Art](https://github.com/walthill/production2/wiki/Technical-Design)
+### [Tech Art](https://github.com/walthill/production2/wiki/Technical-Art)
 
 ***
 
