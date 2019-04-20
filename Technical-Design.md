@@ -6,7 +6,7 @@ This is the central page for technical breakdowns of the game's systems and mech
 
 [Speed Surfaces](https://github.com/walthill/production2/wiki/Speed-Surfaces)
 
-[Rails]()
+[Rails](https://github.com/walthill/production2/wiki/Rails)
 
 [Collectibles]()
 
