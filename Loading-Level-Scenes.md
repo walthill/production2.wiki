@@ -2,7 +2,7 @@
 
 # Loading Level Scenes
 
-Due to our use of Unity's [multi-scene editing](https://github.com/walthill/production2/wiki/Multi-Scene-Editing), we needed to implement a way to load those scenes in when building the executable for _Reboot_. To solve this problem, we built an editor-friendly script to dynamically load in all the required scenes, with a loading screen displayed during the loading process.
+Due to our use of Unity's [multi-scene editing](https://github.com/walthill/production2/wiki/Multi-Scene-Editing), we needed to implement a way to load those scenes in when building the executable for _Reboot_. To solve this problem, we built an editor-friendly script to dynamically load in all the required scenes, with a loading screen displayed during the loading process. `SceneLoadingBoi` also contains functions for unloading levels.
 
 ## Setting up the Scene Boi
 **NOTE:** Make sure any scenes you want to load are placed added to the [Build Settings](https://docs.unity3d.com/Manual/BuildSettings.html).
@@ -27,6 +27,13 @@ public class ListWrapper
 Loading in the necessary scenes is handled in the `Start()` function of `SceneLoadingBoi`. The persistent scenes are loaded in first and the level scenes are loaded afterwards. There is a private variable `currentLevelIndex` which specifies which element from `mLevelScenes` to load. 
 
 Loading is performed asynchronously. For each level scene loaded, a function call is made to the loading screen in order to correspond the loading bar with the progress of the asynchronous loading. 
+
+```C#
+foreach (int sceneNum in mLevelScenes[index].sceneList)
+{
+    loadingScreen.Show(SceneManager.LoadSceneAsync(sceneNum, LoadSceneMode.Additive));
+}
+```
 
 Once an asynchronous loading call has been made for each scene, `SceneLoadingBoi` waits for player input. While waiting for player input, the active scene is set. Once player input is received, the loading screen is deactivated, Time.timeScale is set to 1, and the game clock begins to run. 
 
