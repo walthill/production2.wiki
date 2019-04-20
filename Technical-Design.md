@@ -4,7 +4,7 @@ This is the central page for technical breakdowns of the game's systems and mech
 
 [Player Movement](https://github.com/walthill/production2/wiki/Player-Movement-Home)
 
-[Speed Surfaces]()
+[Speed Surfaces](https://github.com/walthill/production2/wiki/Speed-Surfaces)
 
 [Rails]()
 
