@@ -22,4 +22,4 @@ This is the central page for technical breakdowns of the game's systems and mech
 
 **Audio**
 
-[Dynamic Sound System]()
+[Dynamic Sound System](https://github.com/walthill/production2/wiki/Dynamic-Sound-System)
