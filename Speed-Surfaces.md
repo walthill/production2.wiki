@@ -16,7 +16,7 @@ This script is attached to the player and detects the players interaction with t
 `float passiveBoostMultiplier`- How much of a passive speed boost the player gets on the speed surface.
 
 ## Speed Surface Boi
-[`SpeedSurfaceBoi.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/SpeedSurfaceBoi.cs) This script tracks all speed surfaces and updates the [`SpeedSurfaceScript.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/SpeedSurfaceScript.cs)
+[`SpeedSurfaceBoi.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/SpeedSurfaceBoi.cs) This script is attached to an empty game object in the level scene to track all speed surfaces and update all [`SpeedSurfaceScript.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/SpeedSurfaceScript.cs) scripts
 
 ### Public Functions
 
@@ -24,4 +24,8 @@ This script is attached to the player and detects the players interaction with t
 
 ## Speed Gate
 [`SpeedGate.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/SpeedGate.cs)
-Attached to the speed 
+Attached to the charge surface, used to communicate the required speed to the [`PlayerSpeedSurface.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/PlayerSpeedSurface.cs) script
+
+### Public Variables
+`public SpeedChannel speedRequired` - This is set by the [`SpeedSurfaceScript.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/SpeedSurfaceScript.cs)
+ and checked by the [`PlayerSpeedSurface.cs`](https://github.com/walthill/production2/blob/develop/prototype3/P3/Assets/Scripts/PlayerSpeedSurface.cs) script
