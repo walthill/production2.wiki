@@ -8,7 +8,7 @@ This is the central page for technical breakdowns of the game's systems and mech
 
 [Rails](https://github.com/walthill/production2/wiki/Rails)
 
-[Collectibles]()
+[Collectibles](https://github.com/walthill/production2/wiki/Collectibles)
 
 [Scoring](https://github.com/walthill/production2/wiki/Scoring)
 
